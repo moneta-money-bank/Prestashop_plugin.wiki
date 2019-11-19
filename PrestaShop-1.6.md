@@ -19,7 +19,7 @@ Notes:
 * Installation & screenshots are based on PrestaShop 1.6.18 version
 
 ## Installation & Configuration
-1.	Install the module like any PrestaShop module by going to Modules and Services > Module and Services page, click on the button ‘Add a new module’ on the top right, then select the universalpay.zip file from local and click on ‘Upload this module’ button.
+1.	Install the module like any PrestaShop module by going to Modules and Services > Module and Services page, click on the button ‘Add a new module’ on the top right, then select the .zip file from local and click on ‘Upload this module’ button.
 ![install1 6](https://user-images.githubusercontent.com/20408449/64261172-00297500-cf24-11e9-9f40-8df8d5b04936.png)
 2.	Once installed you should see the message: "The module was successfully downloaded".
 ![install2](https://user-images.githubusercontent.com/20408449/64261568-a2e1f380-cf24-11e9-92ec-17d6117fe383.png)
