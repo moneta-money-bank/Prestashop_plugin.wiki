@@ -19,8 +19,7 @@ Notes:
 * Installation & screenshots are based on PrestaShop 1.7.5 version
 
 ## Installation & Configuration
-1.      Install the module like any PrestaShop module by going to Modules > Module Catalog page and click on "Upload a Module".
-
+1.       Install the module like any PrestaShop module by going to Modules > Module Catalog page and click on "Upload a Module".
 ![install1](https://user-images.githubusercontent.com/20408449/64269457-cfe8d300-cf31-11e9-802c-dfd4561d563d.png)
 2.	Once installed you should see the message: "Module Installed".
 ![install2](https://user-images.githubusercontent.com/20408449/64269508-e55dfd00-cf31-11e9-8e1d-d65514522944.png)
